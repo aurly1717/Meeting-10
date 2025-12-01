@@ -1,0 +1,2 @@
+Hello, this is content inside data.txt!
+This file was created using Java.
